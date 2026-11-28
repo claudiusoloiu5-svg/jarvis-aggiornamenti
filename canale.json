@@ -1,7 +1,7 @@
 {
-  "version": "2.1.36",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.36/JARVIS-Supremo-2.1.36.zip",
-  "sha256": "3ae7e086bd7e2ccfedf67928a3a406230da0a049de14cc2a8d53cccdc3b5a570",
-  "notes": "A riposo la sfera cambia luce. Non viene ridisegnata.",
+  "version": "2.1.37",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.37/JARVIS-Supremo-2.1.37.zip",
+  "sha256": "eebfe08a2871536a4af81b848464000715f3252f0062837979110c2207a9525f",
+  "notes": "Niente 3D. I gradi, solo se ci sono.",
   "released": "2026-11-28"
 }
