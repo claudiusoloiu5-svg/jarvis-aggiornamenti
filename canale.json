@@ -1,7 +1,7 @@
 {
-  "version": "2.1.25",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.25/JARVIS-Supremo-2.1.25.zip",
-  "sha256": "841a904279d1716f3e6d16c60a48bde27c1d5f3c0d268fadcb0458a9fa05a92a",
-  "notes": "Ollama sceglie lo strumento. I dati restano sul computer.",
+  "version": "2.1.26",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.26/JARVIS-Supremo-2.1.26.zip",
+  "sha256": "e606c1f216ce1d9ef3335593ec48b5aaeae158b6db59bd4d0d9290161767af9c",
+  "notes": "Fuori casa solo con Tailscale. I dati restano sul computer.",
   "released": "2026-11-28"
 }
