@@ -1,7 +1,7 @@
 {
-  "version": "2.1.32",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.32/JARVIS-Supremo-2.1.32.zip",
-  "sha256": "ff5c5cbf7f0b87df2eedfb14ea94af542b5101df5c786c1302e6db7245497fcc",
-  "notes": "Grok, ChatGPT o Gemini. Esce solo la domanda.",
+  "version": "2.1.33",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.33/JARVIS-Supremo-2.1.33.zip",
+  "sha256": "74e6811a08830cefe9bb49f6f1da4611acdc57f1b228a47dfa1746071fa14baa",
+  "notes": "Il limite, se il servizio lo dice. I dati restano sul computer.",
   "released": "2026-11-28"
 }
