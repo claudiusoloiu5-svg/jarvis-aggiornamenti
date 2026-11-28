@@ -1,7 +1,7 @@
 {
-  "version": "2.1.35",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.35/JARVIS-Supremo-2.1.35.zip",
-  "sha256": "60bbf4d8c010bead4cb24e537e5bfe3ce51edde1e96800307a93c6e0c656d63c",
-  "notes": "Le barre seguono il computer. La pagina non si ridisegna se il numero è lo stesso.",
+  "version": "2.1.36",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.36/JARVIS-Supremo-2.1.36.zip",
+  "sha256": "bb17058f9913ad5bd0f6c15f9c2f54d0c919eddd2d871b7d590273496ca94fa3",
+  "notes": "A riposo la sfera cambia luce. Non viene ridisegnata.",
   "released": "2026-11-28"
 }
