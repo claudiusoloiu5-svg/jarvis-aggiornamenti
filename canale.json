@@ -1,7 +1,7 @@
 {
-  "version": "2.1.31",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.31/JARVIS-Supremo-2.1.31.zip",
-  "sha256": "fc1599549ad81d15082f126cfd4038a0d80655dd22a646c6e1e419c9ee7dd1c5",
-  "notes": "Una frase, più fatti, una risposta. I dati restano sul computer.",
+  "version": "2.1.32",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.32/JARVIS-Supremo-2.1.32.zip",
+  "sha256": "ff5c5cbf7f0b87df2eedfb14ea94af542b5101df5c786c1302e6db7245497fcc",
+  "notes": "Grok, ChatGPT o Gemini. Esce solo la domanda.",
   "released": "2026-11-28"
 }
