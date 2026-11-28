@@ -1,7 +1,7 @@
 {
-  "version": "2.1.27",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.27/JARVIS-Supremo-2.1.27.zip",
-  "sha256": "e53af39a9f780a8674222ed41d69971946a48f2dd2cf157f3b57f3dc456b5c92",
-  "notes": "Apre Tailscale. Il telefono legge lo stato del computer.",
+  "version": "2.1.28",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.28/JARVIS-Supremo-2.1.28.zip",
+  "sha256": "9850db1cbbad8a2a2be484eef6825186ff4b622fde0cabeefe32ea81d6429713",
+  "notes": "Il telefono mostra gli stessi fatti. I dati restano sul computer.",
   "released": "2026-11-28"
 }
