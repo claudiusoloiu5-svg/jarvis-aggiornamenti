@@ -1,7 +1,7 @@
 {
-  "version": "2.1.34",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.34/JARVIS-Supremo-2.1.34.zip",
-  "sha256": "51fc358734ae4c8e90750febf8cedaf3a5559b995ecb63082584e8d992b581c7",
-  "notes": "Meno peso. Tre barre del computer.",
+  "version": "2.1.35",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.35/JARVIS-Supremo-2.1.35.zip",
+  "sha256": "60bbf4d8c010bead4cb24e537e5bfe3ce51edde1e96800307a93c6e0c656d63c",
+  "notes": "Le barre seguono il computer. La pagina non si ridisegna se il numero è lo stesso.",
   "released": "2026-11-28"
 }
