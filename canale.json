@@ -1,7 +1,7 @@
 {
-  "version": "2.1.20",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.20/JARVIS-Supremo-2.1.20.zip",
-  "sha256": "3538999453cf31547f85789da5e6c0b67ed76947d299e1f554772a7df77c8f02",
-  "notes": "Dieci punti. I dati restano sul computer.",
+  "version": "2.1.21",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.21/JARVIS-Supremo-2.1.21.zip",
+  "sha256": "182f2778cd1a142410f291735759dd846710a851a690bc3ed0f9068aaf7247aa",
+  "notes": "Difesa dei comandi, non del computer intero. I dati restano sul computer.",
   "released": "2026-11-28"
 }
