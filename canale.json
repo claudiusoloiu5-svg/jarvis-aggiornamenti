@@ -1,7 +1,7 @@
 {
-  "version": "2.1.42",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.42/JARVIS-Supremo-2.1.42.zip",
-  "sha256": "22c406dd63b23a226bc38c88410f99c22725d759e6d37d49d9db11004dd98c18",
-  "notes": "Sblocca il processo rimasto.",
+  "version": "2.1.43",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.43/JARVIS-Supremo-2.1.43.zip",
+  "sha256": "adb72502ff05f394ed11c3a170648faf5d03eea09066a0c52da0e6a3b95de51a",
+  "notes": "Finestra solo locale. Rendite leggibile.",
   "released": "2026-11-29"
 }
