@@ -1,7 +1,7 @@
 {
-  "version": "2.1.40",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.40/JARVIS-Supremo-2.1.40.zip",
-  "sha256": "337abc8b7dac877a46975b3eb590c2df19316802fa8b70087f12abc6dfac50e9",
-  "notes": "Finestra ripristinata. Temperatura a parte.",
+  "version": "2.1.41",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.41/JARVIS-Supremo-2.1.41.zip",
+  "sha256": "f80e8ed27d5d5ff8f6bc72d3889f1be7a9bae547793ec24358cf1a8c60bb4c0a",
+  "notes": "Riparte se era rimasto acceso senza finestra.",
   "released": "2026-11-29"
 }
