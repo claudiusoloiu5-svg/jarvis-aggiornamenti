@@ -1,7 +1,7 @@
 {
-  "version": "2.1.10",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.10/JARVIS-Supremo-2.1.10.zip",
-  "sha256": "dd7a6a48cb8f87e2aaa19cd7fdebf34fc1194fcfc4957f148ae842384d5a5242",
-  "notes": "Finestra più pulita. I dati restano sul computer.",
+  "version": "2.1.11",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.11/JARVIS-Supremo-2.1.11.zip",
+  "sha256": "c55867dc9c0fb8b5f60f4eed0ca2f540422cf295a4577f47aff7a352af921440",
+  "notes": "Scrive, riassume, elenca. I dati restano sul computer.",
   "released": "2026-11-28"
 }
