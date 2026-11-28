@@ -1,7 +1,7 @@
 {
-  "version": "2.1.24",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.24/JARVIS-Supremo-2.1.24.zip",
-  "sha256": "e272322cd1d56a3cea8eea630e267cedad4e84bc27f4de4b00464f71463f2cf5",
-  "notes": "Dieci buchi chiusi. I dati restano sul computer.",
+  "version": "2.1.25",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.25/JARVIS-Supremo-2.1.25.zip",
+  "sha256": "841a904279d1716f3e6d16c60a48bde27c1d5f3c0d268fadcb0458a9fa05a92a",
+  "notes": "Ollama sceglie lo strumento. I dati restano sul computer.",
   "released": "2026-11-28"
 }
