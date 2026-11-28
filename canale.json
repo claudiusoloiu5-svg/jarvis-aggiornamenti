@@ -1,7 +1,7 @@
 {
-  "version": "2.1.11",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.11/JARVIS-Supremo-2.1.11.zip",
-  "sha256": "c55867dc9c0fb8b5f60f4eed0ca2f540422cf295a4577f47aff7a352af921440",
-  "notes": "Scrive, riassume, elenca. I dati restano sul computer.",
+  "version": "2.1.12",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.12/JARVIS-Supremo-2.1.12.zip",
+  "sha256": "53b567a5fe88e99b32c78b3ccf12b9197b225e0caa4875e6c3a6c43453971900",
+  "notes": "Memoria, Calendario e Ollama. I dati restano sul computer.",
   "released": "2026-11-28"
 }
