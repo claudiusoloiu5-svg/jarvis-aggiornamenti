@@ -1,7 +1,7 @@
 {
-  "version": "2.1.50",
-  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.50/JARVIS-Supremo-2.1.50.zip",
-  "sha256": "9a50494f1cfb44d4c0519a03d953c3e91a42e2656e59bc3de4c09859df02d3b7",
-  "notes": "Content Rewards locale.",
+  "version": "2.1.51",
+  "url": "https://github.com/claudiusoloiu5-svg/jarvis-aggiornamenti/releases/download/v2.1.51/JARVIS-Supremo-2.1.51.zip",
+  "sha256": "beda805885c6647c4c7c5372ba1a4aa675d1d3b8680c7c85c0ce6e82f8755e7d",
+  "notes": "Chiavi chiuse all'avvio.",
   "released": "2026-11-29"
 }
